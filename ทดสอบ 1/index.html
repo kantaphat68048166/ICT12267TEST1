@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kantaphat Movie</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span style="color: white;">KANTAPHAT</span><span style="color: var(--sf-cyan);">MOVIE</span>
+            </a>
+            
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+                            ภาพยนตร์
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">ล้วงลับเวทีลวง</a></li>
+                            <li><a class="dropdown-item" href="#">เซลล์ขยันพันธุ์เดือด</a></li>
+                            <li><a class="dropdown-item" href="#">Gundam Seed Freedom Special Edition</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#about">เกี่ยวกับเรา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-banner">
+        <div class="container">
+            <h1 class="display-3">มหาภาพยนตร์สุดโหด มันส์ ฮา</h1>
+        </div>
+    </header>
+
+    <section class="container my-5 fade-in-section" id="movies">
+        <h2 class="text-center mb-5" style="color: var(--sf-orange); font-weight: 700;">กำลังฉาย</h2>
+        <div class="row g-4">
+            
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div style="overflow: hidden;">
+                        <img src="https://sahamongkolfilm.com/wp-content/uploads/2025/02/Seven-Veils-Poster-TH.jpg" class="card-img-top" alt="ล้วงลับเวทีลวง" style="height: 400px; object-fit: cover;">
+                    </div>
+                    <div class="card-body text-center p-4">
+                        <h5 class="card-title text-light fw-bold">ล้วงลับเวทีลวง</h5>
+                        <button class="btn btn-custom mt-3 w-75" data-bs-toggle="modal" data-bs-target="#movieModal1">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div style="overflow: hidden;">
+                        <img src="https://thisisgamethailand.com/wp-content/uploads/2025/03/ai_Poster_V.Thai-Cell-at-work-716x1024.jpg" class="card-img-top" alt="เซลล์ขยันพันธุ์เดือด" style="height: 400px; object-fit: cover;">
+                    </div>
+                    <div class="card-body text-center p-4">
+                        <h5 class="card-title text-light fw-bold">เซลล์ขยันพันธุ์เดือด</h5>
+                        <button class="btn btn-custom mt-3 w-75" data-bs-toggle="modal" data-bs-target="#movieModal2">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div style="overflow: hidden;">
+                        <img src="https://pbs.twimg.com/media/F_We3ukaoAAv99T.jpg" class="card-img-top" alt="Gundam Seed Freedom" style="height: 400px; object-fit: cover;">
+                    </div>
+                    <div class="card-body text-center p-4">
+                        <h5 class="card-title text-light fw-bold">Gundam Seed Freedom<br><small class="text-secondary fs-6">Special Edition</small></h5>
+                        <button class="btn btn-custom mt-3 w-75" data-bs-toggle="modal" data-bs-target="#movieModal3">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container my-5 py-5 fade-in-section" id="about" style="background-color: var(--sf-card); border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+        <div class="row">
+            <div class="col-12 text-center px-lg-5">
+                <h2 style="color: var(--sf-cyan); font-weight: 700;">เกี่ยวกับเรา</h2>
+                <div style="width: 60px; height: 3px; background-color: var(--sf-orange); margin: 15px auto;"></div>
+                <p class="text-secondary mt-4 fs-5 px-md-5">
+                    KANTAPHAT MOVIE ผู้นำทางด้านความบันเทิงระดับพรีเมียม เรามุ่งมั่นที่จะมอบประสบการณ์การชมภาพยนตร์ที่ดีที่สุดให้กับคุณ 
+                    ด้วยระบบภาพและเสียงที่ล้ำสมัย พร้อมอัปเดตภาพยนตร์ใหม่ล่าสุดก่อนใคร สัมผัสความมันส์ทะลุจอได้แล้ววันนี้!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 fade-in-section" id="contact">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="p-5" style="background-color: var(--sf-card); border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+                    <h2 class="text-center mb-4" style="color: var(--sf-orange); font-weight: 700;">ติดต่อเรา</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label text-light">ชื่อ-นามสกุล</label>
+                            <input type="text" class="form-control py-2" placeholder="ระบุชื่อ-นามสกุลของคุณ">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-light">อีเมล</label>
+                            <input type="email" class="form-control py-2" placeholder="example@email.com">
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label text-light">ข้อความ</label>
+                            <textarea class="form-control" rows="4" placeholder="พิมพ์ข้อความที่คุณต้องการติดต่อ..."></textarea>
+                        </div>
+                        <div class="text-center mt-4">
+                            <button type="submit" class="btn btn-custom px-5 py-3 fw-bold w-100 fs-5">ส่งข้อความ</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-5">
+        <div class="container">
+            <div class="mb-4">
+                <a href="https://www.facebook.com/share/1Cgh8V7pQz/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/s.sudkhetz?igsh=MXVuZ2o0MjE4NXp2eQ==" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://line.me/ti/p/fhL5luZeBe" target="_blank" rel="noopener noreferrer" class="social-icon"><i class="fab fa-line"></i></a>
+            </div>
+            <p class="mb-0 text-secondary" style="letter-spacing: 1px;">© 2025 Movie By 68048166</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="movieModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold fs-4">รายละเอียดภาพยนตร์</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body pt-4">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="https://image.bangkokbiznews.com/uploads/images/contents/w1024/2025/03/xN02oW7qHQKQsuWKVFOt.webp?x-image-process=style/md-webp" class="img-fluid rounded shadow-lg" alt="รูปภาพประกอบ ล้วงลับเวทีลวง">
+                        </div>
+                        <div class="col-md-7 mt-4 mt-md-0">
+                            <h4 class="mb-3" style="color: var(--sf-orange);"><strong>ชื่อภาพยนตร์:</strong> ล้วงลับเวทีลวง</h4>
+                            <p><strong>ผู้กำกับ : </strong>อะตอม อีโกยาน (Atom Egoyan)</p>
+                            <p><strong>นักแสดงนำ : </strong>อแมนด้า ไซเฟร็ด (Amanda Seyfried)</p>
+                            <p class="text-secondary"><strong class="text-light">เนื้อเรื่องย่อ : </strong>จีนีน ผู้กำกับละครเวทีผู้มุ่งมั่นได้รับมอบหมายให้สร้างผลงานโอเปร่าชื่อดัง สะโลเม ของอดีตอาจารย์ของเธอขึ้นมาใหม่ ทว่าความทรงจำอันมืดมนและน่าหวาดหวั่นจากอดีตยังคงตามหลอกหลอนเธอ และเธอก็ได้ปล่อยให้บาดแผลที่ถูกซ่อนทับเอาไว้ให้ประจักษ์แก่สายตา เมื่อเธอกลับเข้าสู่โลกของโอเปร่าอีกครั้งหลังจากห่างหายไปหลายปี</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="movieModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold fs-4">รายละเอียดภาพยนตร์</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body pt-4">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="https://i.pinimg.com/474x/94/4e/bc/944ebc113408fbb32ec4a19c8576c291.jpg" class="img-fluid rounded shadow-lg" alt="รูปภาพประกอบ เซลล์ขยันพันธุ์เดือด">
+                        </div>
+                        <div class="col-md-7 mt-4 mt-md-0">
+                            <h4 class="mb-3" style="color: var(--sf-orange);"><strong>ชื่อภาพยนตร์:</strong> เซลล์ขยันพันธุ์เดือด</h4>
+                            <p><strong>ผู้กำกับ : </strong>ทาเคอุจิ ฮิเดกิ (Hideki Takeuchi)</p>
+                            <p><strong>นักแสดงนำ : </strong>ทาเครุ ซาโต้ (Takeru Satoh), เมอิ นางะโนะ (Mei Nagano)</p>
+                            <p class="text-secondary"><strong class="text-light">เนื้อเรื่องย่อ : </strong>เน้นเรื่องราวของเม็ดเลือดแดงมือใหม่ (AE3803) ที่มักหลงทาง และเม็ดเลือดขาว (U-1146) ผู้คอยกำจัดเชื้อโรค เพื่อรักษาสมดุลและปกป้องร่างกายจากภัยคุกคามต่างๆ </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="movieModal3" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold fs-4">รายละเอียดภาพยนตร์</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body pt-4">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHHOybO4mUrhMP9vEYBBuZGSF2edDhW9gZI2fWHC7KxtPuO6Cl5jmQA7wHrXNNzmwE24OY_FNfjS5MMaKcyBAgw9QumSVHhfFUszdBsOM6c-ohND1hZy3mnyZ627LXvmxKke3jCIlc6VCPHgjniGgHNXWnbFpAVCsZ9DXAF57kzDHqVFIR3yJ-xi9ImA/s1623/Screenshot%202024-01-26%20183112.png" class="img-fluid rounded shadow-lg" alt="รูปภาพประกอบ Gundam Seed Freedom">
+                        </div>
+                        <div class="col-md-7 mt-4 mt-md-0">
+                            <h4 class="mb-3" style="color: var(--sf-orange);"><strong>ชื่อภาพยนตร์:</strong> Gundam Seed Freedom Special Edition</h4>
+                            <p><strong>ผู้กำกับ : </strong>มิซึโอะ ฟุกุดะ (Mitsuo Fukuda)</p>
+                            <p><strong>นักแสดงนำ : </strong> ตัวละครที่สร้างขึ้น</p>
+                            <p class="text-secondary"><strong class="text-light">เนื้อเรื่องย่อ : </strong> เป็นภาคต่อยอดนิยมเล่าเรื่องราวต่อจาก SEED Destiny ในยุค Cosmic Era 75 คิระ ยามาโตะ และพวกพ้องต้องเผชิญหน้ากับความขัดแย้งครั้งใหม่ จากองค์กรปริศนาที่หวังทำลายสันติภาพ โดยเน้นความสัมพันธ์ของตัวละครที่เข้มข้น ฉากต่อสู้ที่อลังการ และความรักที่จัดเต็ม </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

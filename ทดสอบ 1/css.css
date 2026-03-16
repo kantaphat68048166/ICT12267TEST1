@@ -1,0 +1,178 @@
+:root {
+    --sf-navy: #081220;
+    --sf-card: #15263b;
+    --sf-orange: #F37021;
+    --sf-orange-hover: #d95d18;
+    --sf-cyan: #00b4d8;
+    --sf-text: #e0e6ed;
+}
+
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: var(--sf-navy);
+    color: var(--sf-text);
+    overflow-x: hidden;
+}
+
+.navbar {
+    background: rgba(8, 18, 32, 0.85) !important;
+    backdrop-filter: blur(12px); /* ลูกเล่นเบลอพื้นหลัง */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 300;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--sf-orange);
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+.nav-link:hover {
+    color: var(--sf-orange) !important;
+}
+.dropdown-menu {
+    background-color: var(--sf-card);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.dropdown-item {
+    color: var(--sf-text);
+    transition: all 0.2s;
+}
+.dropdown-item:hover {
+    background-color: var(--sf-orange);
+    color: #fff;
+    padding-left: 20px; /* ลูกเล่นข้อความเลื่อนขวาตอน Hover */
+}
+
+.hero-banner {
+    background: linear-gradient(to bottom, rgba(8, 18, 32, 0.3), var(--sf-navy)), 
+                url('https://c4.wallpaperflare.com/wallpaper/862/449/162/jack-reacher-star-wars-interstellar-movie-john-wick-wallpaper-preview.jpg') center/cover fixed; /* Parallax effect เบาๆ */
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    animation: fadeIn 1.5s ease-out;
+}
+.hero-banner h1 {
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(0, 180, 216, 0.6); /* เรืองแสงสีฟ้า */
+}
+
+.card {
+    background-color: var(--sf-card);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s;
+}
+.card:hover {
+    transform: translateY(-15px); /* เด้งขึ้นแบบนุ่มนวล */
+    box-shadow: 0 15px 35px rgba(0, 180, 216, 0.2); /* เงาสีฟ้า */
+}
+.card-img-top {
+    transition: transform 0.5s;
+}
+.card:hover .card-img-top {
+    transform: scale(1.05); /* รูปซูมเข้าเล็กน้อย */
+}
+.btn-custom {
+    background: linear-gradient(45deg, var(--sf-orange), #ff914d);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+}
+.btn-custom:hover {
+    background: linear-gradient(45deg, var(--sf-orange-hover), var(--sf-orange));
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(243, 112, 33, 0.4);
+}
+
+.modal-content {
+    background-color: var(--sf-card);
+    color: var(--sf-text);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+.modal-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.modal-title {
+    color: var(--sf-cyan);
+}
+.btn-close {
+    filter: invert(1) opacity(0.7);
+}
+.btn-close:hover {
+    filter: invert(1) opacity(1);
+}
+
+.form-control {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+.form-control:focus {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-color: var(--sf-cyan);
+    box-shadow: 0 0 0 0.25rem rgba(0, 180, 216, 0.25);
+}
+
+footer {
+    background-color: #040910;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.2rem;
+    margin: 0 10px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.social-icon:hover {
+    background-color: var(--sf-orange);
+    color: white;
+    transform: translateY(-5px) scale(1.1);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.fade-in-section {
+    animation: fadeIn 1s ease-out forwards;
+}
